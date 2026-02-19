@@ -1,7 +1,8 @@
 # news_app
 
-A new Flutter project.
-
+Global News – Stay Updated, Anytime, Anywhere Your all-in-one mobile application for real-time world news, delivering the latest headlines from top international sources straight to your phone. Key Features Live News Feed: Instant updates from trusted sources including BBC, Reuters, CNN, Al Jazeera, AP, The Guardian, and 70+ more , Shows the latest top headlines from around the world in real-time
+Lets you browse news by category: General, Business, Entertainment, Health, Science, Sports, Technology
+Powerful search across all articles
 ## Getting Started
 
 This project is a starting point for a Flutter application.
